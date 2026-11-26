@@ -22,9 +22,9 @@ function Home() {
           </p>
 
           <div className="contact-pills">
-            <span className="pill">
+            <a href="mailto:unzilaimaduddin@gmail.com" className="pill" target="_blank" rel="noopener noreferrer">
               📧 unzilaimaduddin@gmail.com
-            </span>
+            </a>
 
             <span className="pill">
               📞 +92 3XX XXXXXXX

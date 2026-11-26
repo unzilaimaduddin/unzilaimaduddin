@@ -22,7 +22,7 @@ function Contact() {
                         📧 Email Me
                     </a>
 
-                    <a href="#" className="outline-btn">
+                    <a href="https://www.linkedin.com/in/unzila-imaduddin/" className="outline-btn">
                         LinkedIn
                     </a>
 

@@ -30,7 +30,7 @@ function Home() {
               📞 +92 3XX XXXXXXX
             </span>
 
-            <a href="#" className="pill">
+            <a href="https://www.linkedin.com/in/unzila-imaduddin/" className="pill">
               <i className="fa-brands fa-linkedin"></i> LinkedIn
             </a>
 

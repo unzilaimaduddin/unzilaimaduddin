@@ -1,16 +1,23 @@
-# React + Vite
+# Unzila Imaduddin | Portfolio 💻
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My personal portfolio website, built with React to showcase my skills and projects.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [unzilaimaduddin.netlify.app](https://unzilaimaduddin.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Sections
+- Home
+- Skills
+- Projects (7 JavaScript projects with live demos)
+- Contact
 
-## React Compiler
+## Features
+- Fully responsive design
+- Light and dark mode toggle
+- Project cards linking to live demos
+- Clean, modern UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies
+- React
+- Vite
+- CSS
+- Deployed on Netlify

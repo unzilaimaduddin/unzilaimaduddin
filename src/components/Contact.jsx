@@ -22,11 +22,11 @@ function Contact() {
                         📧 Email Me
                     </a>
 
-                    <a href="https://www.linkedin.com/in/unzila-imaduddin/" className="outline-btn">
+                    <a href="https://www.linkedin.com/in/unzila-imaduddin/" className="outline-btn" target="_blank" rel="noopener noreferrer">
                         LinkedIn
                     </a>
 
-                    <a href="https://github.com/unzilaimaduddin" className="outline-btn">
+                    <a href="https://github.com/unzilaimaduddin" className="outline-btn" target="_blank" rel="noopener noreferrer">
                         GitHub
                     </a>
                 </div>

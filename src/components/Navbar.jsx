@@ -13,6 +13,7 @@ function Navbar() {
             </h2>
             <ul className="nav-links">
                 <li><a href="#home" onClick={(e) => scrollToSection(e, "home")}>HOME</a></li>
+                <li><a href="#about" onClick={(e) => scrollToSection(e, "about")}>ABOUT</a></li>
                 <li><a href="#skills" onClick={(e) => scrollToSection(e, "skills")}>SKILLS</a></li>
                 <li><a href="#projects" onClick={(e) => scrollToSection(e, "projects")}>PROJECTS</a></li>
                 <li><a href="#contact" onClick={(e) => scrollToSection(e, "contact")}>CONTACT</a></li>

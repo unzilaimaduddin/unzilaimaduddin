@@ -4,50 +4,50 @@ function Projects() {
       icon: "⛅",
       name: "Weather App",
       description:
-        "Real-time weather app using Open-Mateo API with geocoding search.",
-      link: "#",
+        "Real-time weather app using Open-Meteo API with geocoding search.",
+      link: "https://unzila-weather-app.netlify.app",
     },
     {
       icon: "✅",
       name: "To-Do List",
       description:
         "Task manager to add, complete, and delete daily to-do items.",
-      link: "#",
+      link: "https://unzila-todo-list.netlify.app/",
     },
     {
       icon: "❌",
       name: "Tic-Tac-Toe",
       description:
         "Classic two-player Tic-Tac-Toe game with win detection.",
-      link: "https://tic-tac-toe-by-unzila.vercel.app/",
+      link: "https://unzila-tic-tac-toe.netlify.app/",
     },
     {
       icon: "✊",
       name: "Rock-Paper-Scissors",
       description:
         "Interactive Rock-Paper-Scissors game against the computer.",
-      link: "#",
+      link: "https://unzila-rock-paper-scissors.netlify.app/",
     },
     {
       icon: "📝",
       name: "Notes App",
       description:
         "Note-taking app with localStorage so notes persist after refresh.",
-      link: "#",
+      link: "https://unzila-notes-app.netlify.app/",
     },
     {
       icon: "💱",
       name: "Currency Converter",
       description:
         "Live currency converter using ExchangeRate API with async/await.",
-      link: "#",
+      link: "https://unzila-currency-converter.netlify.app/",
     },
     {
       icon: "🔢",
       name: "Calculator",
       description:
         "Fully functional calculator with button-click sound effects.",
-      link: "#",
+      link: "https://unzila-calculator.netlify.app/",
     },
   ];
 
@@ -64,7 +64,9 @@ function Projects() {
 
             <p>{project.description}</p>
 
-            <a href={project.link}>View Project</a>
+            <a href={project.link} target="_blank" rel="noopener noreferrer">
+                 View Project
+            </a>
           </div>
         ))}
       </div>

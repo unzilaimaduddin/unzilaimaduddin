@@ -93,9 +93,11 @@ nav ul li a:hover {
   color: #db2777;
 }
 
-/* =========================
-   HOME SECTION
-========================= */
+/*  HOME */
+.home {
+  padding: 120px 60px 100px;
+  background-color: #fdf2f8;
+}
 
 .home-section {
   position: relative;
@@ -127,10 +129,6 @@ nav ul li a:hover {
   align-items: center;
   gap: 80px;
 }
-
-/* =========================
-   LEFT SIDE
-========================= */
 
 .home-left {
   max-width: 700px;
@@ -168,10 +166,6 @@ nav ul li a:hover {
   color: #e21b70;
 }
 
-/* =========================
-   CONTACT BUTTONS
-========================= */
-
 .contact-pills {
   display: flex;
   flex-wrap: wrap;
@@ -203,9 +197,6 @@ nav ul li a:hover {
   transform: translateY(-2px);
 }
 
-/* =========================
-   VIEW PROJECT BUTTON
-========================= */
 
 .cta-button {
   display: inline-block;
@@ -224,9 +215,6 @@ nav ul li a:hover {
   transform: translateY(-2px);
 }
 
-/* =========================
-   RIGHT SIDE CARD
-========================= */
 
 .home-right {
   display: flex;
@@ -249,7 +237,6 @@ nav ul li a:hover {
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
 }
 
-/* Card top dots */
 
 .card-top {
   display: flex;
@@ -295,7 +282,6 @@ nav ul li a:hover {
   background: #28c840;
 }
 
-/* Technology tags */
 
 .code-tags {
   display: flex;
@@ -314,9 +300,6 @@ nav ul li a:hover {
   border: 1px solid var(--tag-border);
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
 
 @media (max-width: 900px) {
   .home-section {
@@ -405,6 +388,94 @@ nav ul li a:hover {
   .code-tags {
     position: relative;
     z-index: 1;
+  }
+}
+
+/* About */
+
+.about {
+  padding: 100px 60px;
+  margin-top: 70px;
+}
+
+.about-container {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+  margin-top: 70px;
+}
+
+.section-tag {
+  color: #e21b70; 
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.about-text h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 10px 0 25px;
+}
+
+.about-text p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  max-width: 550px;
+}
+
+body.dark .about-text p {
+  color: #ccc;
+}
+
+.about-stats {
+  flex: 1;
+  min-width: 280px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-box {
+  background-color: #ffffff;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 70px;
+}
+
+.stat-box h3 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #e21b70;
+  margin-bottom: 15 px;
+}
+
+.stat-box p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+  max-width: none;
+}
+
+body.dark .stat-box {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
   }
 }
 

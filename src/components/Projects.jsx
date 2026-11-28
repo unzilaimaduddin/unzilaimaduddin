@@ -1,5 +1,13 @@
 function Projects() {
   const projectList = [
+        {
+      icon: "⚛️",
+      name: "Weather App (React)",
+      description:
+        "Weather app built with React using useState, async/await and Open-Meteo API.",
+      link: "https://unzila-weather-app-react.netlify.app/",
+    },
+    
     {
       icon: "⛅",
       name: "Weather App",

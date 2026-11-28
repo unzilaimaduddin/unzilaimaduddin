@@ -26,9 +26,9 @@ function Home() {
               📧 unzilaimaduddin@gmail.com
             </a>
 
-            <span className="pill">
+            <a href="tel:+923XX XXXXXXX" className="pill" target="_blank" rel="noopener noreferrer">
               📞 +92 3XX XXXXXXX
-            </span>
+            </a>
 
             <a href="https://www.linkedin.com/in/unzila-imaduddin/" className="pill" target="_blank" rel="noopener noreferrer">
               <i className="fa-brands fa-linkedin"></i> LinkedIn

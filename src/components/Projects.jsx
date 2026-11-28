@@ -1,6 +1,13 @@
 function Projects() {
   const projectList = [
         {
+      icon: "📝",
+      name: "To-Do App (React)",
+      description:
+        "To-do app built with React using useState, useEffect and localStorage.",
+      link: "https://unzila-todo-app-react.netlify.app/",
+    },
+        {
       icon: "⚛️",
       name: "Weather App (React)",
       description:

@@ -1,20 +1,28 @@
 function Projects() {
   const projectList = [
-        {
+
+    {
+      icon: "🛍️",
+      name: "MyShop (React)",
+      description:
+        "Online shopping app built with React, React Router and Context API. Browse products, search, filter by category and manage cart.",
+      link: "https://myshop-unzila.vercel.app/",
+    },
+    {
       icon: "📝",
       name: "To-Do App (React)",
       description:
         "To-do app built with React using useState, useEffect and localStorage.",
       link: "https://unzila-todo-app-react.netlify.app/",
     },
-        {
+    {
       icon: "⚛️",
       name: "Weather App (React)",
       description:
         "Weather app built with React using useState, async/await and Open-Meteo API.",
       link: "https://unzila-weather-app-react.netlify.app/",
     },
-    
+
     {
       icon: "⛅",
       name: "Weather App",
@@ -80,7 +88,7 @@ function Projects() {
             <p>{project.description}</p>
 
             <a href={project.link} target="_blank" rel="noopener noreferrer">
-                 View Project
+              View Project
             </a>
           </div>
         ))}

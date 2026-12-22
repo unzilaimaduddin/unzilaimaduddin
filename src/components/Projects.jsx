@@ -2,6 +2,14 @@ function Projects() {
   const projectList = [
 
     {
+      icon: "💜",
+      name: "Purple Store (React)",
+      description:
+        "Modern e-commerce website built with React, React Router and CSS. Features include product search, category filtering, product details, shopping cart, quantity management and checkout.",
+      link: "https://purple-store-unzila.vercel.app/",
+    },
+
+    {
       icon: "🛍️",
       name: "MyShop (React)",
       description:
